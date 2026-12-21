@@ -17,10 +17,8 @@ public class GoldensUnitRework extends Mod{
             //show dialog upon startup
             Time.runTask(10f, () -> {
                 BaseDialog dialog = new BaseDialog("frog");
-                dialog.cont.add("behold").row();
-                //mod sprites are prefixed with the mod name (this mod is called 'example-java-mod' in its config)
-                dialog.cont.image(Core.atlas.find("unit-rework-frog")).pad(20f).row();
-                dialog.cont.button("I see", dialog::hide).size(100f, 50f);
+                dialog.cont.add("The mod works").row();
+                dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
         });
@@ -29,6 +27,26 @@ public class GoldensUnitRework extends Mod{
     @Override
     public void loadContent(){
         Log.info("Loading some example content.");
+        var ReignSwarmerBullet = new MissileBulletType(4.2f, 42){{
+            homingPower = 0.08f;
+            width = 8f;
+            height = 8f;
+            shrinkX = shrinkY = 0f;
+            homingRange = 80f;
+            splashDamageRadius = 35f;
+            splashDamage = 45f;
+            lifetime = 62f;
+        }};
+        var ReignSwarmer = new Weapon("reign-swarmer"){{
+            x = 4f;
+            y = 0f;
+            rotate = true;
+            shooty = 3.5f;
+            bullet = ReignSwarmerBullet;
+        }}
+        mindustry.type.UnitType reign = (mindustry.type.UnitType) mindustry.Vars.content.getByName(
+            mindustry.ctype.ContentType.unit, "reign"
+        );
+        reign.weapons.add(ReignSwarmer);
     }
-
 }
