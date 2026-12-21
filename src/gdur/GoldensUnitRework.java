@@ -43,7 +43,7 @@ public class GoldensUnitRework extends Mod{
             rotate = true;
             shooty = 3.5f;
             bullet = ReignSwarmerBullet;
-        }}
+        }};
         mindustry.type.UnitType reign = (mindustry.type.UnitType) mindustry.Vars.content.getByName(
             mindustry.ctype.ContentType.unit, "reign"
         );
