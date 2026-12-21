@@ -47,7 +47,6 @@ public class GoldensUnitRework extends Mod{
         Weapon ReignSwarmer = new Weapon("unit-rework-reign-swarmer");
         ReignSwarmer.x = 5f; ReignSwarmer.y = 12f; ReignSwarmer.reload = 12f; ReignSwarmer.inaccuracy = 10f;
         ReignSwarmer.bullet = ReignSwarmerBullet;
-        UnitTypes.reign.weapons.add(ReignSwarmer);
     }
 
 }
