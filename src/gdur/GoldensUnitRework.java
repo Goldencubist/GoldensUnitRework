@@ -6,6 +6,11 @@ import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.type.Weapon;
 import mindustry.ui.dialogs.*;
+import mindustry.entities.bullet.MissileBulletType;
+import mindustry.type.UnitType;
+import mindustry.Vars;
+import mindustry.ctype.ContentType;
+
 
 public class GoldensUnitRework extends Mod{
 
@@ -26,7 +31,7 @@ public class GoldensUnitRework extends Mod{
 
     @Override
     public void loadContent(){
-        Log.info("Loading some example content.");
+        Log.info("Loading reign's modifications");
         var ReignSwarmerBullet = new MissileBulletType(4.2f, 42){{
             homingPower = 0.08f;
             width = 8f;
@@ -44,8 +49,8 @@ public class GoldensUnitRework extends Mod{
             shooty = 3.5f;
             bullet = ReignSwarmerBullet;
         }};
-        mindustry.type.UnitType reign = (mindustry.type.UnitType) mindustry.Vars.content.getByName(
-            mindustry.ctype.ContentType.unit, "reign"
+        UnitType reign = (UnitType) Vars.content.getByName(
+            ContentType.unit, "reign"
         );
         reign.weapons.add(ReignSwarmer);
     }
