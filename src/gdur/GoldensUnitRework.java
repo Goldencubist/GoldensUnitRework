@@ -40,7 +40,7 @@ public class GoldensUnitRework extends Mod{
             shrinkX = shrinkY = 0f;
             homingRange = 80f;
             splashDamageRadius = 35f;
-            splashDamage = 45f;
+            splashDamage = 25f;
             lifetime = 62f;
             lightningDamage = 20;
             lightning = 5;
@@ -50,16 +50,17 @@ public class GoldensUnitRework extends Mod{
             frontColor = Pal.surgeAmmoFront;
         }};
         var ReignSwarmer = new Weapon("reign-swarmer"){{
-            reload = 20;
+            reload = 15f;
             x = 8f;
             y = 4f;
-            rotate = false;
+            rotate = true;
+            rotateSpeed = 1.5;
             bullet = ReignSwarmerBullet;
         }};
         UnitType reign = (UnitType) Vars.content.getByName(
             ContentType.unit, "reign"
         );
-        reign.weapons.forEach(weapon -> weapon.reload = 18f);
+        reign.weapons.forEach(weapon -> weapon.reload = 20f);
         reign.weapons.add(ReignSwarmer);
     }
 }
