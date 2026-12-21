@@ -46,7 +46,6 @@ public class GoldensUnitRework extends Mod{
             x = 4f;
             y = 0f;
             rotate = true;
-            shooty = 3.5f;
             bullet = ReignSwarmerBullet;
         }};
         UnitType reign = (UnitType) Vars.content.getByName(
