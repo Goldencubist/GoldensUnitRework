@@ -44,7 +44,7 @@ public class GoldensUnitRework extends Mod{
             lifetime = 62f;
             lightningDamage = 20;
             lightning = 4;
-            lightningLength = 25f;
+            lightningLength = 25;
 
             hitColor = backColor = trailColor = Pal.surgeAmmoBack;
             frontColor = Pal.surgeAmmoFront;
