@@ -29,22 +29,6 @@ public class GoldensUnitRework extends Mod{
     @Override
     public void loadContent(){
         Log.info("Loading some example content.");
-        MissileBulletType ReignSwarmerBullet = new MissileBulletType(3.7f, 18){{
-            width = 8f;
-            height = 8f;
-            shrinkY = 0f;
-            splashDamageRadius = 25f;
-            splashDamage = 25f * 1.4f;
-            hitEffect = Fx.blastExplosion;
-            despawnEffect = Fx.blastExplosion;
-            ammoMultiplier = 4f;
-            lightningDamage = 10;
-            lightning = 2;
-            lightningLength = 10;
-        }};
-        Weapon ReignSwarmer = new Weapon("unit-rework-reign-swarmer");
-        ReignSwarmer.x = 5f; ReignSwarmer.y = 12f; ReignSwarmer.reload = 12f; ReignSwarmer.inaccuracy = 10f;
-        ReignSwarmer.bullet = ReignSwarmerBullet;
     }
 
 }
