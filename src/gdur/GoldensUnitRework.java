@@ -40,9 +40,7 @@ public class GoldensUnitRework extends Mod{
             ammoMultiplier = 4f;
             lightningDamage = 10;
             lightning = 2;
-            lightningLength = 10;        
-            hitColor = backColor = trailColor = Pal.surgeAmmoBack;
-            frontColor = Pal.surgeAmmoFront;
+            lightningLength = 10;
         }};
         Weapon ReignSwarmer = new Weapon("unit-rework-reign-swarmer");
         ReignSwarmer.x = 5f; ReignSwarmer.y = 12f; ReignSwarmer.reload = 12f; ReignSwarmer.inaccuracy = 10f;
