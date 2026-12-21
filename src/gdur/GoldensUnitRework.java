@@ -10,6 +10,7 @@ import mindustry.entities.bullet.MissileBulletType;
 import mindustry.type.UnitType;
 import mindustry.Vars;
 import mindustry.ctype.ContentType;
+import mindustry.graphics.Pal;
 
 
 public class GoldensUnitRework extends Mod{
@@ -41,11 +42,17 @@ public class GoldensUnitRework extends Mod{
             splashDamageRadius = 35f;
             splashDamage = 45f;
             lifetime = 62f;
+            lightningDamage = 20;
+            lightning = 5;
+            lightningLength = 10;
+            
+            hitColor = backColor = trailColor = Pal.surgeAmmoBack;
+            frontColor = Pal.surgeAmmoFront;
         }};
         var ReignSwarmer = new Weapon("reign-swarmer"){{
             x = 4f;
             y = 0f;
-            rotate = true;
+            rotate = false;
             bullet = ReignSwarmerBullet;
         }};
         UnitType reign = (UnitType) Vars.content.getByName(
