@@ -39,12 +39,12 @@ public class GoldensUnitRework extends Mod{
             height = 8f;
             shrinkX = shrinkY = 0f;
             homingRange = 80f;
-            splashDamageRadius = 35f;
+            splashDamageRadius = 25f;
             splashDamage = 25f;
             lifetime = 62f;
             lightningDamage = 20;
-            lightning = 5;
-            lightningLength = 10;
+            lightning = 4;
+            lightningLength = 25f;
 
             hitColor = backColor = trailColor = Pal.surgeAmmoBack;
             frontColor = Pal.surgeAmmoFront;
@@ -54,7 +54,7 @@ public class GoldensUnitRework extends Mod{
             x = 8f;
             y = 4f;
             rotate = true;
-            rotateSpeed = 1.5;
+            rotateSpeed = 1.5f;
             bullet = ReignSwarmerBullet;
         }};
         UnitType reign = (UnitType) Vars.content.getByName(
