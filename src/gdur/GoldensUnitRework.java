@@ -22,8 +22,8 @@ public class GoldensUnitRework extends Mod{
         Events.on(ClientLoadEvent.class, e -> {
             //show dialog upon startup
             Time.runTask(10f, () -> {
-                BaseDialog dialog = new BaseDialog("frog");
-                dialog.cont.add("The mod works").row();
+                BaseDialog dialog = new BaseDialog("Mod");
+                dialog.cont.add("Your units have been rebalanced!!!").row();
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
