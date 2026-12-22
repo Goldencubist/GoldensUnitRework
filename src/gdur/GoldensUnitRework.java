@@ -49,7 +49,7 @@ public class GoldensUnitRework extends Mod{
             hitColor = backColor = trailColor = Pal.surgeAmmoBack;
             frontColor = Pal.surgeAmmoFront;
         }};
-        var ReignSwarmer = new Weapon("reign-swarmer"){{
+        var ReignSwarmer = new Weapon("unit-rework-reign-swarmer"){{
             reload = 15f;
             x = 8f;
             y = 4f;
