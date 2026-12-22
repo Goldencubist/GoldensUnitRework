@@ -24,6 +24,7 @@ public class GoldensUnitRework extends Mod{
             Time.runTask(10f, () -> {
                 BaseDialog dialog = new BaseDialog("Mod");
                 dialog.cont.add("Your units have been rebalanced!!!").row();
+                dialog.cont.add("Please note that the mod is not finished yet and will be updated").row();
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
