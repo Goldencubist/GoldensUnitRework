@@ -59,10 +59,18 @@ public class GoldensUnitRework extends Mod{
             inaccuracy = 10f;
             bullet = ReignSwarmerBullet;
         }};
-        UnitType reign = (UnitType) Vars.content.getByName(
-            ContentType.unit, "reign"
-        );
+        UnitType reign = (UnitType) Vars.content.getByName(ContentType.unit, "reign");
         reign.weapons.forEach(weapon -> weapon.reload = 20f);
         reign.weapons.add(ReignSwarmer);
+
+        UnitType scepter = (UnitType) Vars.content.getByName(ContentType.unit, "scepter");
+        int maxIndex = scepter.weapons.size - 1;
+        for (int i = 0; i < maxIndex; i++) {
+            if (scepter.weapons.get(i).name.equals("scepter-mount")) {
+                maxIndex -= 1; scepter.weapons.remove(i);
+            } else if (scepter.weapons.get(i).name.equals("scepter-weapon")) {
+                scepter.weapons.get(i).reload = 75;
+            }
+        }
     }
 }

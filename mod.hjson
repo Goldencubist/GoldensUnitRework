@@ -2,7 +2,7 @@ name: "unit-rework"
 displayName: "Golden's Unit Rework"
 author: "GoldenDev12"
 description: "A rework of units I think are overpowered or underpowered"
-version: "1.0.0"
+version: "1.1.0"
 minGameVersion: "160.7"
 java: true
 main: gdur.GoldensUnitRework
